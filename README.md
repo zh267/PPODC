@@ -17,28 +17,15 @@
 bash run_all.sh
 ```
 
-或直接运行：
+
 
 ```bash
-python run_chapter4_simulation.py --mc 0
-```
-
-`--mc 0` 表示主脚本使用包内预置的 Monte Carlo 汇总表，这样可以快速重生成主要图表。若要重新计算 Monte Carlo 表格，单独运行：
-
-```bash
-python run_monte_carlo_only.py --mc 20
-```
-
-投稿前建议把样本数提高，例如：
-
-```bash
-python run_monte_carlo_only.py --mc 100
+python run_monte_carlo_only.py --mc 500
 ```
 
 ## LaTeX compile
 
 ```bash
 xelatex chapter4_standalone.tex
-```
+``
 
-建议使用 XeLaTeX 编译中文。如果并入英文 SCI 模板，可把 `chapter4_body.tex` 翻译为英文，并保留 `figures/` 与 `tables/` 路径结构。
